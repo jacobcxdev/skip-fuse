@@ -9,7 +9,7 @@ let package = Package(
         .library(name: "SkipFuse", type: .dynamic, targets: ["SkipFuse"]),
     ],
     dependencies: [
-        .package(url: "https://source.skip.tools/skip-android-bridge.git", "0.0.0"..<"2.0.0"),
+        .package(path: "../skip-android-bridge"),
         .package(url: "https://source.skip.tools/swift-jni.git", "0.0.0"..<"2.0.0"),
     ],
     targets: [
